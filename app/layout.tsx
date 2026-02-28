@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import type { Metadata } from "next";
 import { Navbar } from "@/components/layout/Navbar";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -21,6 +22,7 @@ export default function RootLayout({
             Copyright by basislab.net | Powered by @mechatronicslab.net
           </div>
         </footer>
+        <SpeedInsights />
       </body>
     </html>
   );
