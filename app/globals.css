@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #f8fafc;
+  color: #0f172a;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.panel-frame {
+  @apply rounded-xl border border-text/10 bg-bg shadow-panel;
+}
+
+.panel-title {
+  @apply text-xs font-semibold uppercase tracking-[0.14em] text-text/70;
+}
+
+.panel-subtle {
+  @apply text-xs text-text/60;
+}
+
+.edu-card {
+  @apply rounded-2xl border border-text/10 bg-bg shadow-panel;
+}
+
+.edu-section-title {
+  @apply text-2xl font-semibold tracking-tight text-text sm:text-3xl;
+}
+
+.edu-muted {
+  @apply text-sm leading-6 text-text/70;
+}
+
+.focus-ring {
+  @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+}
+
+.editor-executed-line {
+  background: rgba(37, 99, 235, 0.12);
+  border-left: 3px solid #2563eb;
+}
+
+.editor-executed-line-glyph {
+  background: #f59e0b;
+  border-radius: 9999px;
+}
